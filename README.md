@@ -2,6 +2,8 @@
 
 A Python/Flask tool that detects prompt injection attacks in LLM inputs using regex pattern matching and heuristic scoring, returning a risk score, attack classification, and sanitised output.
 
+🌐 **Live Demo:** https://prompt-injection-detector-dm1n.onrender.com
+
 ## Demo
 
 ### Input Form
